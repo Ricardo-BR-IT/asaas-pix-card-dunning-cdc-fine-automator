@@ -1,0 +1,28 @@
+{
+  "slug": "asaas-pix-card-dunning-cdc-fine-automator",
+  "name": "Asaas Pix Card Dunning & CDC Fine Automator",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • Antifraude e Recuperação de Crédito",
+  "pitch_summary": "Automatiza a régua de cobrança aplicando multa de 2% e juros pro-rata de 1% a.m. conforme o Art. 42 do CDC, gerando instantaneamente um Pix Copia-e-Cola com CRC16-CCITT em caso de falha no cartão.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "evaluate_cdc_late_fees",
+    "generate_recovery_pix_brcode",
+    "sync_asaas_billing_status"
+  ],
+  "sample_payload": {
+    "invoice_id": "pay_98374928374",
+    "due_date": "2023-10-10",
+    "original_value": 1500.0,
+    "days_overdue": 14,
+    "apply_cdc_fine": true,
+    "interest_rate_monthly": 1.0
+  },
+  "scopes": [
+    "payments:read",
+    "payments:write",
+    "webhooks:manage",
+    "customers:read"
+  ],
+  "payment_url": "https://buy.stripe.com/6oU3cx2VPcWue8AdIv9N21H"
+}
